@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 80rem;
+  --breakpoint-xl: 87.5rem;
+  --breakpoint-2xl: 96rem;
+
+  /* Fonts */
+  --font-lobster: "Lobster", serif;
+  --font-inter: "Inter", sans-serif;
+
+  /* Custom colors - Primary */
+  --color-p-50: hsl(150, 66%, 96%);
+  --color-p-100: hsl(150, 64%, 91%);
+  --color-p-200: hsl(150, 60%, 80%);
+  --color-p-300: hsl(150, 55%, 67%);
+  --color-p-400: hsl(150, 51%, 52%);
+  --color-p-500: hsl(150, 69%, 42%);
+  --color-p-600: hsl(150, 74%, 30%);
+  --color-p-700: hsl(150, 75%, 24%);
+  --color-p-900: hsl(160, 65%, 17%);
+  --color-p-950: hsl(160, 73%, 9%);
+
+  /* Custom colors - Neutral */
+  --color-n-50: hsl(210, 14%, 98%);
+  --color-n-100: hsl(210, 20%, 93%);
+  --color-n-200: hsl(210, 22%, 85%);
+  --color-n-500: hsl(217, 20%, 58%);
+  --color-n-600: hsl(217, 18%, 54%);
+  --color-n-700: hsl(217, 17%, 40%);
+  --color-n-800: hsl(220, 14%, 12%);
+}
+
+@utility contaner {
+  margin-inline: auto;      /* Căn giữa theo chiều ngang */
+  padding-inline: 1rem;     /* Padding trái/phải: 16px */
+  padding-block: 2rem;      /* Padding trên/dưới: 32px */
+  width: 100%;              /* Chiều rộng 100% */
+  overflow-x: clip;         /* Ẩn nội dung tràn ngang */
+  max-width: 1536px;        /* Chiều rộng tối đa 1536px */
+
+  @media (min-width: theme('--breakpoint-md')) {  /* Khi màn hình ≥ 768px */
+    padding-inline: 4.5rem;   /* Padding trái/phải tăng lên 72px */
+    padding-block: 3rem;      /* Padding trên/dưới tăng lên 48px */
+  }
+}
